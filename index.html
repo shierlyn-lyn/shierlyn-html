@@ -1,0 +1,48 @@
+<html>
+<head>
+<title> Sumative </title>
+<link rel="stylesheet" href="sumative.css">
+</head>
+<body>
+	<div class="kotak">
+		<h1> Formulir Pendaftaran </h1>
+		<label> Nama Lengkap: </label>
+			<input type="text" id="name" placeholder="Contoh: Lyn">
+		<label> Kelas: </label>
+			<input type="text" id="kelas" placeholder="Contoh: Sec4-Mark Z">
+		<label> Pilih Ekstrakulikuler (3 pilihan) </label>
+		<div class="kotak1">
+		<label> 
+			<input type="radio" name="ekstra" value="basket"> Basket
+		</label>
+		<label>
+			<input type="radio" name="ekstra" value="futsal"> Futsal
+		</label>
+		<label>
+			<input type="radio" name="ekstra" value="choir"> Paduan Suara
+		</label>
+	</div>
+		<label> Pilih Jadwal Belajar (wajib pilih salah satu) </label>
+	<div class="kotak2">
+		<label> 
+			<input type="radio" name="jadwal" value="Pagi(07.00-12.00)"> Pagi(07.00-12.00)
+		</label>
+		<label>
+			<input type="radio" name="jadwal" value="Siang(12.30-17.00)"> Siang(12.30-17.00)
+		</label>
+		<label>
+			<input type="radio" name="jadwal" value="Sore(17.30-20.30)"> Sore(17.30-20.30)
+		</label>
+		<label>
+			<input type="radio" name="jadwal" value="Campuran(fleksibel)"> Campuran(fleksibel)
+		</label>
+	</div>
+			<button id="pilihan1"> Daftar Sekarang </button>
+			<button id="pilihan2"> Reset form </button>
+		<div class="box" id="hasil">
+			Form telat direset. Silahkan ini ulang data pendaftaran.
+		</div>
+	</div>
+<script src="sumative.js"></script>
+</body>
+</html>

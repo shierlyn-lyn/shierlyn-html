@@ -1,0 +1,58 @@
+body{
+	background-color:#c8e5e8;
+}
+.kotak{
+	margin-top:20px;
+	max-width: 500px;
+	background: #f0f9fa;
+	padding: 20px;
+	border-radius: 20px;
+	margin:auto;
+}
+.kotak1{
+	margin-top:20px;
+	max-width: 500px;
+	background: #dce2e3;
+	padding: 10px;
+	border-radius: 20px;
+	margin:auto;
+}
+.kotak2{
+	margin-top:20px;
+	max-width: 500px;
+	background: #dce2e3;
+	padding: 10px;
+	border-radius: 20px;
+	margin:auto;
+	
+}
+label{
+	display: block;
+	margin-top: 10px;
+	font-weight:bold;
+}
+.box{
+	margin-top:20px;
+	padding:10px;
+	background-color:#d1dfe0;
+	border-radius:8px;
+	font-weight:bold;
+	white-space:pre-line;
+}
+button{
+	border-radius:15px;
+	font-weight:bold;
+	background-color:#d1dfe0;
+	padding:10px;
+	margin-top:20px;
+}
+h1{
+	background:#cedfe0;
+	text-align:center;
+}
+input[type="text"]{
+	background:white;
+	border-color:white;
+	border-radius:20px;
+	margin:10px auto;
+}
